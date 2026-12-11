@@ -1,302 +1,417 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <head>
-    <meta charset="utf-8">
-    <title>About JianCheng</title>
-    <link href="assets/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script>
-    <link href="css/index.css" rel="stylesheet">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Jian-Cheng (David) Chang — Data Engineer & Analyst specializing in Spark SQL ETL, Python, Statistics, Machine Learning, and Power BI.">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      document.querySelector('meta[name="color-scheme"]').content = localStorage.getItem('color-scheme') ?? 'light dark';
+    } catch {}
+  </script>
+  <title>Jian-Cheng (David) Chang — Data Engineer | Analyst</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="css/index.css" rel="stylesheet">
 </head>
 
 <body>
-    <!-- Optional JavaScript -->
-    <!-- jQuery first, then Popper.js, then Bootstrap JS -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
-    <script>
-        $(function () {
-            $('.collapse').on('shown.bs.collapse', function (e) {
-                $('html,body').animate({
-                    scrollTop: $(this).offset().top -80
-                }, 500); 
-            }); 
-        });
-        </script>    
-    <!--title-->
-    <main>
-        <button onclick="topFunction()" id="myBtn" title="Go to top">Top</button>
-        <div class="container py-3">
-            <div class="p-5 mb-1 text-bg-dark rounded-1">
-                <div class="container-fluid py-5">
-                    <h1 class="display-5 fw-bold">JianCheng (David) Chang</h1>
-                    <p class="p1">
-                        Data Analyst/Scientist
-                    </p>
-                    <p class="p1">Apply myself to be a statistical expert/consultant, keep improving
-                        programming, learning English and Japanese to enchance competitiveness. <br>
-                        During the office time, work efficient and innovative. <br>
-                        After work, enrich life by reading and exercising.
-                    </p>
-                    <button class="btn btn-primary btn-lg" type="button"
-                        onclick="window.open('https://www.linkedin.com/in/jian-cheng-chang-%E5%BC%B5%E5%81%A5%E8%AA%A0-56798b9a/')">
-                        <a class="hyperlink">
-                            <img class="button_img" src="assets/image/linkedin.png" />
-                            <span>LinkedIn</span>
-                        </a>
-                    </button>
-                    <button class="btn btn-info btn-lg" type="button"
-                        onclick="window.open('https://www.facebook.com/profile.php?id=100000197862435')">
-                        <a class="hyperlink">
-                            <img class="button_img" src="assets/image/facebook.png" />
-                            <span>Facebook</span>
-                        </a>
-                    </button>
-                    <button class="btn btn-success btn-lg" type="button" onclick="window.open('https://aris.tw/')">
-                        <a class="hyperlink">
-                            <img class="button_img" src="assets/image/website_logo.png" />
-                            <span>Blog</span>
-                        </a>
-                    </button>
-                </div>
-            </div>
-            <br>
-            <!--collapse-->
-            <div class="d-grid gap-2 d-md-flex justify-content-center">
-                <button class="btn btn-outline-primary" type="button" data-bs-toggle="collapse" data-bs-target="#aboutme" aria-expanded="false" aria-controls="aboutme" >
-                About Me
-                </button>
-                <button class="btn btn-outline-success" type="button" data-bs-toggle="collapse" data-bs-target="#workexp" aria-expanded="false" aria-controls="workexp" >
-                Work Experience
-                </button>
-                <button class="btn btn-outline-danger" type="button" data-bs-toggle="collapse" data-bs-target="#photo" aria-expanded="false" aria-controls="photo" >
-                Photo
-                </button>
-                <button class="btn btn-outline-info" type="button" data-bs-toggle="collapse" data-bs-target="#sbmap" aria-expanded="false" aria-controls="sbmap" >
-                Snowboarding Map
-                </button>
-            </div>
-            <p>
-            <!--About me-->
-                <div class="collapse" id="aboutme">
-                    <div class="card card-body">
-                        <div class="position-relative">
-                            <div class="position-absolute top-0 end-0">
-                                <button type="button" class="btn-close" aria-label="Close" data-bs-toggle="collapse" data-bs-target="#aboutme" aria-expanded="false" aria-controls="aboutme"></button>
-                            </div>
-                                <h3 class="all_h">張健誠
-                                    <small class="text-muted">Jian-Cheng Chang, David Chang</small>
-                                </h3>
-                            <p>
-                                <dl class="row">
-                                    <dt class="col-sm-3">Nationalilty</dt>
-                                    <dd class="col-sm-9"><mark>Taiwan</mark></dd>
+  <a class="skip-link" href="#main">Skip to main content</a>
 
-                                    <dt class="col-sm-3">Birthday</dt>
-                                    <dd class="col-sm-9">1991/04/21</dd>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="JianCheng Chang Home">
+        <span class="brand-mark">JC</span>
+        <span class="brand-name">David Chang</span>
+      </a>
 
-                                    <dt class="col-sm-3">Email</dt>
-                                    <dd class="col-sm-9">david0912928@gmail.com</dd>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+      </nav>
 
-                                    <dt class="col-sm-3">Skill</dt>
-                                    <dd class="col-sm-9">Statistic, Python, JMP, MSSQL, SAS, SPSS, PLSQL, Power BI, minitab</dd>
+      <div class="header-actions">
+        <button type="button" class="icon-btn theme-toggle" id="theme-toggle" aria-label="Toggle color theme">
+          <span class="theme-icon theme-icon--light" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+            </svg>
+          </span>
+          <span class="theme-icon theme-icon--dark" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+            </svg>
+          </span>
+          <span class="sr-only theme-label--to-dark">Switch to dark theme</span>
+          <span class="sr-only theme-label--to-light">Switch to light theme</span>
+        </button>
 
-                                    <dt class="col-sm-3">Language</dt>
-                                    <dd class="col-sm-9">Chinese, English</dd>
+        <button type="button" class="icon-btn menu-toggle" id="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="4" x2="20" y1="7" y2="7"></line>
+            <line x1="4" x2="20" y1="12" y2="12"></line>
+            <line x1="4" x2="20" y1="17" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
 
-                                    <dt class="col-sm-3">Hobby</dt>
-                                    <dd class="col-sm-9">Fitness, Swimming, Snowboarding, Read, Investment</dd>
-                                </dl>
-                            </p>
-                            <h3 class="all_h">Academic Background</h3>
-                            <br>
-                            <table class="table">
-                                <tbody>
-                                    <tr>
-                                        <th scope="row">2013-2015</th>
-                                        <td>Master</td>
-                                        <td>Industrial Engineering and Management</td>
-                                        <td>National Chiao Tung University</td>
-                                    </tr>
-                                        <th scope="row">2009-2013</th>
-                                        <td>Bachelor</td>
-                                        <td>Statistics</td>
-                                        <td>National Taipei University</td>
-                                </tbody>
-                            </table>
-                        </div>
-                    </div>
-                </div>
-            </p>
-            <!--Work Experience-->
-            <p>
-                <div class="collapse" id="workexp">
-                    <div class="card card-body">
-                        <div class="position-relative">
-                            <div class="position-absolute top-0 end-0">
-                                <button type="button" class="btn-close" aria-label="Close" data-bs-toggle="collapse" data-bs-target="#workexp" aria-expanded="false" aria-controls="workexp"></button>
-                            </div>
-                            <!--Sea limited-->
-                            <h3 class="all_h">
-                                &nbsp;&nbsp; <u>Data Analyst</u>
-                            </h3>
-                            <p class="p2">
-                                <strong>Sea Limited</strong>, Taipei City, Taiwan, <i>March 2022 - present</i><br>
-                            <ol>
-                                <li>Support Malaysia Financial Collegues develop financial data cleaning automation with python and sql and link with Shopee's data platform.</li>
-                                <li>Support Singapore HQ Data Team to revise financial data cleaning code.</li>
-                            </ol>
-                            </p>
-                            <!--Topco Global-->
-                            <h3 class="all_h">
-                                &nbsp;&nbsp; <u>Data Analyst</u>
-                            </h3>
-                            <p class="p2">
-                                <strong>Topco Global</strong>, Taipei City, Taiwan, <i>July 2020 - March 2022</i><br>
-                            <ol>
-                                <li>Power BI: Importing, teaching and supporting (Reduce 90% work time)
-                                    <ul>
-                                        <li>Semi-Conductor Chemistry Material SPC Chart</li>
-                                        <li>Retail Information Overview (MoM, YoY, ....)</li>
-                                        <li>Retail Basket Analysis</li>
-                                    </ul>
-                                </li>
-                                <br>
-                                <li>
-                                    AI
-                                    <ul>
-                                        <li>Semi-Conductor Material Consumption Forecast & Procurement Recommendation</li>
-                                        <li>Retail Business Predict Member's Repurchasing Probability in Next 30 days and Sales Call Recommendation</li>
-                                        <li>Solar Power Module Predictive Maintenance</li>
-                                    </ul>
-                                </li>
-                                <br>
-                                <li>
-                                    Routine Job Automation (Reduce 90% work time)
-                                    <ul>
-                                        <li>Semi-Conductor Material Order PDF file Text Capturing & link with Oracle ERP</li>
-                                        <li>Solar Power Module Inverter Input Current Auto-comparison and Visualization</li>
-                                        <li>Taiwan Insolation Duration Visualization</li>
-                                    </ul>
-                                </li>
-                            </ol>
-                            </p>
-                            <!--Coretronic-->
-                            <h3 class="all_h">
-                                &nbsp;&nbsp; <u>MIS Senior Engineer</u>
-                            </h3>
-                            <p class="p2">
-                                <strong>Coretronic</strong>, Hsinchu, Taiwan, <i>April 2019 - June 2020</i><br>
-                            <ol>
-                                <li>Experimental Data Analysis - Gauge RR and Association Rule</li>
-                                <li>Power BI Report: FAB's Yield, Efficiency and CPK Value</li>
-                                <li>Last Time buy Estimating</li>
-                                <li>Warranty Price Calculation by Reliability</li>
-                            </ol>
-                            </p>
-                            <!--IE Industrial Engineer-->
-                            <h3 class="all_h">
-                                &nbsp;&nbsp; <u>IE Industrial Engineer</u>
-                            </h3>
-                            <p class="p2">
-                                <strong>SPIL</strong>, Hsinchu, Taiwan, <i>January 2018 - March 2020</i><br>
-                            <ol>
-                                <li>Product Price Report & Monthly Cost Calculation Automation</li>
-                                <li>System Design: Testing Time Comparison System</li>
-                                <li>Testing Time prediction Modeling: Establish a Testing Time Prediction Model for IC-Testing</li>
-                            </ol>
-                            </p>
-                            <!--Testing Process Engineer (WSPE)-->
-                            <h3 class="all_h">
-                                &nbsp;&nbsp; <u>Testing Process Engineer (WSPE)</u>
-                            </h3>
-                            <p class="p2">
-                                <strong>SPIL</strong>, Hsinchu, Taiwan, <i>October 2015 - December 2018</i><br>
-                            <ol>
-                                <li>Defend T. corp. Suspect the Parameter of the Prober Machine by DOE</li>
-                                <li>N. corp. Probes' Life DOE Test - Improve Probes' Life</li>
-                                <li>Participate and Support to Optimize WS Production Line Automation</li>
-                                <li>Parameter Control & Machine Log Analysis Automation - Get Internal Award</li>
-                            </ol>
-                            </p>
-                        </div>
-                    </div>
-                </div>
-            </p>
-            <!--Life photo-->
-            <p>
-                <div class="collapse" id="photo">
-                    <div class="card card-body">
-                        <div class="position-relative">
-                            <div class="position-absolute top-0 end-0">
-                                <button type="button" class="btn-close" aria-label="Close" data-bs-toggle="collapse" data-bs-target="#photo" aria-expanded="false" aria-controls="photo"></button>
-                            </div>
-                        </div>
-                        <div class="d-grid gap-2 d-md-flex justify-content-center">
-                            <figure>
-                            <img src="picture/23172579_2095988460417729_3072952149122574510_n.jpg" class="rounded" alt="" width="300" height="300">
-                            <figcaption></figcaption>
-                            </figure>
-                            <figure>
-                            <img src="picture/82955819_3570585379624689_6427764951871389696_n.jpg" class="rounded" alt="" width="300" height="300">
-                            <figcaption></figcaption>
-                            </figure>
-                        </div>
-                        <div class="d-grid gap-2 d-md-flex justify-content-center">
-                            <img src="picture/308622_282480068435253_5355695_n.jpg" class="rounded" alt="" width="300" height="400">
-                            <img src="picture/48169794_2701317896551446_1929985838410629120_n.jpg" class="rounded" alt="" width="300" height="300">
-                        </div>
-                    </div>
-                </div>
-            </p>
-            <!--Snowboarding map-->
-            <p>
-                <div class="collapse" id="sbmap">
-                    <div class="card card-body">   
-                        <div class="position-relative">
-                            <div class="position-absolute top-0 end-0">
-                                <button type="button" class="btn-close" aria-label="Close" data-bs-toggle="collapse" data-bs-target="#sbmap" aria-expanded="false" aria-controls="sbmap"></button>
-                            </div>
-                        </div>
-                        <div class="text-center">
-                            <p>
-                            <scan class="font-weight-bold" style="color:green">Green Point</scan> = Have been<br>
-                            <scan class="font-weight-bold" style="color:red">Red Point</scan> = Want to go
-                            </p>
-                            <div class="embed-responsive embed-responsive-16by9">
-                                <iframe class="embed-responsive-item" src="https://www.google.com/maps/d/u/0/embed?mid=1uaeupuDR1Wt2ZijR6z8ATUWNv5xcyBg&ehbc=2E312F" width="640" height="480"></iframe>
-                            </div>
-                        </div>   
-                    </div>
-                </div>
-            </p>
-            <footer class="pt-3 mt-4 text-muted border-top">
-                &copy; 2023
-            </footer>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" hidden>
+      <div class="container mobile-nav-inner">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Senior Engineer @ Sea · Taipei, Taiwan</span>
+          </div>
+
+          <h1 class="hero-title">
+            Jian-Cheng <span class="hero-nickname">(David)</span> Chang
+          </h1>
+          <p class="hero-zh" lang="zh-Hant">張健誠 · Data Engineer | Analyst</p>
+
+          <p class="hero-bio">
+            Background in statistics, with experience across semiconductor testing, process engineering,
+            and data analytics—including ML demand forecasting, manufacturing analytics, and Python automation.
+            Currently working with Python and Spark SQL on data processing, ETL optimization, and data quality at Sea.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="mailto:david0912928@gmail.com">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+              <span>Get in Touch</span>
+            </a>
+
+            <button type="button" class="btn btn-ghost" id="copy-email" data-email="david0912928@gmail.com">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect>
+                <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path>
+              </svg>
+              <span class="copy-label">Copy Email</span>
+            </button>
+
+            <button type="button" class="btn btn-ghost" id="print-resume">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" x2="12" y1="15" y2="3"></line>
+              </svg>
+              <span>Save PDF</span>
+            </button>
+          </div>
+
+          <p class="print-contact" aria-hidden="true">
+            david0912928@gmail.com · Taipei, Taiwan · linkedin.com/in/jian-cheng-chang-張健誠-56798b9a
+          </p>
+
+          <div class="social-row" aria-label="Social links">
+            <a class="social-link" href="https://www.linkedin.com/in/jian-cheng-chang-%E5%BC%B5%E5%81%A5%E8%AA%A0-56798b9a/" target="_blank" rel="noopener noreferrer">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"></path>
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+
+            <a class="social-link" href="https://www.facebook.com/profile.php?id=100000197862435" target="_blank" rel="noopener noreferrer">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95Z"></path>
+              </svg>
+              <span>Facebook</span>
+            </a>
+          </div>
         </div>
-    </main>
-    <!--JS-->
-    <script>
-    // Get the button:
-    let mybutton = document.getElementById("myBtn");
 
-    // When the user scrolls down 20px from the top of the document, show the button
-    window.onscroll = function() {scrollFunction()};
+        <aside class="hero-metrics-panel" aria-label="Career highlights">
+          <div class="metric-item">
+            <span class="metric-value">10+</span>
+            <span class="metric-label">Years in Data &amp; Engineering</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-value">4h → 40m</span>
+            <span class="metric-label">Spark SQL ETL Optimization</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-value">40+</span>
+            <span class="metric-label">ShopeePay FN Models Supported</span>
+          </div>
+        </aside>
+      </div>
+    </section>
 
-    function scrollFunction() {
-    if (document.body.scrollTop > 20 || document.documentElement.scrollTop > 20) {
-        mybutton.style.display = "block";
-    } else {
-        mybutton.style.display = "none";
-    }
-    }
+    <!-- About & Skills Section -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-index">01</span>
+          <div>
+            <h2 class="section-title">About &amp; Capabilities</h2>
+            <p class="section-subtitle">Statistical foundation paired with hands-on data engineering, BI, and process automation.</p>
+          </div>
+        </div>
 
-    // When the user clicks on the button, scroll to the top of the document
-    function topFunction() {
-    document.body.scrollTop = 0; // For Safari
-    document.documentElement.scrollTop = 0; // For Chrome, Firefox, IE and Opera
-    }
+        <div class="about-grid">
+          <!-- Profile & Education -->
+          <div class="card">
+            <h3 class="card-heading">Profile</h3>
+            <dl class="info-list">
+              <div class="info-row">
+                <dt>Name</dt>
+                <dd>Jian-Cheng Chang <span class="muted" lang="zh-Hant">(張健誠)</span></dd>
+              </div>
+              <div class="info-row">
+                <dt>Nationality</dt>
+                <dd>Taiwan</dd>
+              </div>
+              <div class="info-row">
+                <dt>Birthday</dt>
+                <dd class="mono">1991 / 04 / 21</dd>
+              </div>
+              <div class="info-row">
+                <dt>Email</dt>
+                <dd><a class="inline-link mono" href="mailto:david0912928@gmail.com">david0912928@gmail.com</a></dd>
+              </div>
+              <div class="info-row">
+                <dt>Languages</dt>
+                <dd>Mandarin Chinese (Native), English (Business)</dd>
+              </div>
+              <div class="info-row">
+                <dt>Hobbies</dt>
+                <dd>Fitness, Swimming, Snowboarding, Reading, Investing</dd>
+              </div>
+            </dl>
 
-    </script>
+            <hr class="card-divider">
+
+            <h3 class="card-heading">Academic Background</h3>
+            <div class="edu-list">
+              <article class="edu-item">
+                <span class="edu-year mono">2013 – 2015</span>
+                <div>
+                  <h4 class="edu-degree">M.S. in Industrial Engineering &amp; Management</h4>
+                  <p class="edu-school">National Chiao Tung University (NCTU)</p>
+                  <p class="edu-note">Focus: Statistics, DOE &amp; Multivariate Analysis · Graduate TA</p>
+                </div>
+              </article>
+              <article class="edu-item">
+                <span class="edu-year mono">2009 – 2013</span>
+                <div>
+                  <h4 class="edu-degree">B.S. in Statistics</h4>
+                  <p class="edu-school">National Taipei University (NTPU)</p>
+                  <p class="edu-note">Rock Club Bass Player · Student Association</p>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- Technical Skills & Certifications -->
+          <div class="card">
+            <h3 class="card-heading">Technical Toolkit</h3>
+            <p class="card-intro">
+              Bridging statistical rigor with production data engineering—from Spark SQL ETL optimization
+              and XGBoost forecasting to enterprise BI and process automation.
+            </p>
+
+            <div class="skill-groups">
+              <div class="skill-group">
+                <h4 class="skill-group-title">Data Engineering &amp; Big Data</h4>
+                <div class="tag-list">
+                  <span class="tag tag-accent">Python</span>
+                  <span class="tag tag-accent">SQL</span>
+                  <span class="tag tag-accent">Apache Spark</span>
+                  <span class="tag">SQL Tuning</span>
+                  <span class="tag">PL/SQL</span>
+                  <span class="tag">MSSQL</span>
+                  <span class="tag">Oracle</span>
+                  <span class="tag">Linux</span>
+                </div>
+              </div>
+
+              <div class="skill-group">
+                <h4 class="skill-group-title">Statistics &amp; Machine Learning</h4>
+                <div class="tag-list">
+                  <span class="tag tag-accent">Statistics</span>
+                  <span class="tag tag-accent">Machine Learning</span>
+                  <span class="tag tag-accent">DOE / ANOVA</span>
+                  <span class="tag">XGBoost</span>
+                  <span class="tag">Deep Learning</span>
+                  <span class="tag">SPC / Cpk</span>
+                  <span class="tag">Reliability</span>
+                </div>
+              </div>
+
+              <div class="skill-group">
+                <h4 class="skill-group-title">BI &amp; Analytical Tools</h4>
+                <div class="tag-list">
+                  <span class="tag tag-accent">Power BI</span>
+                  <span class="tag tag-accent">JMP</span>
+                  <span class="tag">SAS</span>
+                  <span class="tag">SPSS</span>
+                  <span class="tag">R</span>
+                  <span class="tag">Minitab</span>
+                  <span class="tag">VBA</span>
+                </div>
+              </div>
+            </div>
+
+            <hr class="card-divider">
+
+            <h3 class="card-heading">Licenses &amp; Certifications</h3>
+            <div class="edu-list">
+              <article class="edu-item">
+                <span class="edu-year mono">Mar 2025</span>
+                <div>
+                  <h4 class="edu-degree">Data Engineer Associate</h4>
+                  <p class="edu-school">DataCamp · <span class="mono">Valid through Mar 2027</span></p>
+                </div>
+              </article>
+              <article class="edu-item">
+                <span class="edu-year mono">Feb 2022</span>
+                <div>
+                  <h4 class="edu-degree">Data Talent Seed Program Certificate</h4>
+                  <p class="edu-school">ALPHA Camp</p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Work Experience Section -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-index">02</span>
+          <div>
+            <h2 class="section-title">Work Experience</h2>
+            <p class="section-subtitle">From semiconductor process engineering to enterprise financial data automation.</p>
+          </div>
+        </div>
+
+        <div class="timeline">
+          <!-- Sea -->
+          <article class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="card timeline-card">
+              <div class="role-header">
+                <div>
+                  <h3 class="role-title">Senior Engineer</h3>
+                  <p class="role-company">Sea · <span class="muted">Taipei, Taiwan</span></p>
+                </div>
+                <span class="role-period mono">Apr 2022 – Present</span>
+              </div>
+              <ul class="role-list">
+                <li>Supported the Singapore HQ Data Team in optimizing Spark SQL ETL pipelines, reducing model runtime from <strong>4+ hours to 40 minutes or less</strong> and significantly lowering rerun frequency.</li>
+                <li>Supported <strong>40+ ShopeePay financial (FN) models</strong>, improving data reliability through automated data quality checks, deduplication, reconciliation logic, and daily monitoring.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Topco Scientific -->
+          <article class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="card timeline-card">
+              <div class="role-header">
+                <div>
+                  <h3 class="role-title">Senior Data Analyst</h3>
+                  <p class="role-company">Topco Scientific Co., Ltd. · <span class="muted">Taipei, Taiwan</span></p>
+                </div>
+                <span class="role-period mono">Jul 2020 – Mar 2022</span>
+              </div>
+
+              <div class="role-subgroups">
+                <div class="role-subgroup">
+                  <h4 class="subgroup-title">Machine Learning &amp; Forecasting</h4>
+                  <ul class="role-list">
+                    <li>Developed an <strong>XGBoost</strong> model to forecast customer demand for semiconductor chemical materials using production plans, historical consumption, and derived features.</li>
+                    <li>Combined demand forecasts with inventory levels to estimate future purchasing requirements and support material procurement decisions.</li>
+                    <li>Applied Python to solar inverter current comparison/visualization, solar module predictive maintenance, and retail member repurchase prediction models.</li>
+                  </ul>
+                </div>
+
+                <div class="role-subgroup">
+                  <h4 class="subgroup-title">Power BI &amp; Process Automation <span class="impact-badge">-90% Work Time</span></h4>
+                  <ul class="role-list">
+                    <li>Replaced Excel SPC charts with Power BI, reducing related work time by ~90% while leading company-wide Power BI adoption, training, and support.</li>
+                    <li>Automated PDF data extraction to Oracle ERP and PDF-to-Excel conversion with Python, cutting routine work time by ~90%.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Coretronic -->
+          <article class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="card timeline-card">
+              <div class="role-header">
+                <div>
+                  <h3 class="role-title">Senior Data Analyst Engineer</h3>
+                  <p class="role-company">Coretronic · <span class="muted">Hsinchu, Taiwan</span></p>
+                </div>
+                <span class="role-period mono">Apr 2019 – Jun 2020</span>
+              </div>
+              <ul class="role-list">
+                <li>Analyzed experimental data using Gauge R&amp;R and association rules; built Power BI dashboards for factory yield, efficiency, and process capability (Cpk).</li>
+                <li>Collaborated with customer service and materials specialists on last-time-buy (LTB) estimation, reliability-based warranty pricing models, and sales forecasting.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- SPIL -->
+          <article class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="card timeline-card">
+              <div class="role-header">
+                <div>
+                  <h3 class="role-title">Process Engineer &amp; Industrial Engineer</h3>
+                  <p class="role-company">SPIL (Siliconware Precision Industries) · <span class="muted">Hsinchu, Taiwan</span></p>
+                </div>
+                <span class="role-period mono">Oct 2015 – Mar 2019</span>
+              </div>
+              <ul class="role-list">
+                <li>Applied Design of Experiments (DOE) and ANOVA to investigate machine and process parameters, supporting customer technical inquiries and process troubleshooting.</li>
+                <li>Conducted probe-life experiments using DOE and ANOVA with equipment, tooling, and process engineers to evaluate key factors and improve probe lifespan.</li>
+                <li>Developed automation tools for machine parameter control and log analysis, cutting parameter investigation and log calculation time by <strong>~99%</strong>; collaborated with IT on wafer-sort line automation and system optimization.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">&copy; <span id="current-year">2026</span> Jian-Cheng (David) Chang.</p>
+      <div class="footer-links">
+        <a href="https://www.linkedin.com/in/jian-cheng-chang-%E5%BC%B5%E5%81%A5%E8%AA%A0-56798b9a/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="mailto:david0912928@gmail.com">Email</a>
+        <a href="#top" class="back-to-top">Top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
 </body>
+
 </html>
